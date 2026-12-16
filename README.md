@@ -13,7 +13,7 @@
 
 ### About me
 
-Backend developer with **4.5 years of PHP**. For the last two years I've worked in **fintech**: a crypto payment gateway, a virtual card service and an internal CRM, built as about ten Laravel services sharing one PostgreSQL database.
+Backend developer with about **5 years of PHP**. For the last two years I've worked in **fintech**: a crypto payment gateway, a virtual card service and an internal CRM, built as about ten Laravel services sharing one PostgreSQL database.
 
 - 💳 Most of my work is about money: **payments, payouts, refunds, fees and currency conversion**.
 - 🧩 I've built a public merchant API, a merchant dashboard, a payment form, admin panels and an internal CRM, including a data migration from AmoCRM.
@@ -99,7 +99,7 @@ Backend developer with **4.5 years of PHP**. For the last two years I've worked 
 
 ### Обо мне
 
-Backend-разработчик, пишу на **PHP 4,5 года**. Последние два года работал в **финтехе**: крипто-платёжный шлюз, сервис виртуальных карт и внутренняя CRM. Это около десяти сервисов на Laravel с общей базой PostgreSQL.
+Backend-разработчик, пишу на **PHP около 5 лет**. Последние два года работал в **финтехе**: крипто-платёжный шлюз, сервис виртуальных карт и внутренняя CRM. Это около десяти сервисов на Laravel с общей базой PostgreSQL.
 
 - 💳 Большая часть задач про деньги: **платежи, выплаты, возвраты, комиссии, конвертация валют**.
 - 🧩 Делал публичный API для мерчантов, личный кабинет, платёжную форму, админки и внутреннюю CRM, включая перенос данных из AmoCRM.
